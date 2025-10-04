@@ -1,15 +1,5 @@
 # Rick and Morty Character Management System
 
-## Table of Contents
-1. [Architecture Overview]
-2. [Core Requirements Implementation]
-3. [Design Principles]
-4. [Bonus Features]
-5. [Testing Strategy]
-6. [Running the Application]
-
----
-
 ## Architecture Overview
 
 The solution follows a **clean architecture** pattern with clear separation of concerns across multiple projects:
