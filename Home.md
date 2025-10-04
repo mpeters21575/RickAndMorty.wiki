@@ -1,12 +1,12 @@
 # Rick and Morty Character Management System
 
 ## Table of Contents
-1. [[Architecture Overview](https://claude.ai/chat/d783ed1e-05b8-4a0a-8f18-aec9ed3c8c09#architecture-overview)](#architecture-overview)
-2. [[Core Requirements Implementation](https://claude.ai/chat/d783ed1e-05b8-4a0a-8f18-aec9ed3c8c09#core-requirements-implementation)](#core-requirements-implementation)
-3. [[Design Principles](https://claude.ai/chat/d783ed1e-05b8-4a0a-8f18-aec9ed3c8c09#design-principles)](#design-principles)
-4. [[Bonus Features](https://claude.ai/chat/d783ed1e-05b8-4a0a-8f18-aec9ed3c8c09#bonus-features)](#bonus-features)
-5. [[Testing Strategy](https://claude.ai/chat/d783ed1e-05b8-4a0a-8f18-aec9ed3c8c09#testing-strategy)](#testing-strategy)
-6. [[Running the Application](https://claude.ai/chat/d783ed1e-05b8-4a0a-8f18-aec9ed3c8c09#running-the-application)](#running-the-application)
+1. [Architecture Overview]
+2. [Core Requirements Implementation]
+3. [Design Principles]
+4. [Bonus Features]
+5. [Testing Strategy]
+6. [Running the Application]
 
 ---
 
