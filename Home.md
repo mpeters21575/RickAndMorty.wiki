@@ -410,7 +410,6 @@ public sealed class CharacterMonitorHostedService : BackgroundService
 
 **Features**:
 - Filter by name (partial match)
-- Filter by status (Alive/Dead/Unknown)
 - Filter by species (partial match)
 - Combine multiple filters
 - Server-side filtering for performance
